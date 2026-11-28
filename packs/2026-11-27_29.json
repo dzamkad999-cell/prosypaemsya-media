@@ -79,7 +79,7 @@
    "video": "Shorts рубрики «Пробуждение» из ветки Shorts",
    "caption": "<b>{VIDEO_TITLE}</b>\n\n{VIDEO_URL}\n\n#пробуждение #просыпаемся",
    "condition": "Публикуется, только если ролик готов, вы его одобрили и он выложен на YouTube. Иначе слот пропускается.",
-   "published": null
+   "published": "skipped"
   },
   {
    "id": "sun-0830",
