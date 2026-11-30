@@ -1,6 +1,6 @@
 {
- "status": "pending",
- "approved_by": null,
+ "status": "approved",
+ "approved_by": "Mariia, 2026-11-30 16:18 МСК: «Не надо на одобрение. Просто выпускай» (постоянное правило: пакеты выходят без её проверки)",
  "img_base": "https://raw.githubusercontent.com/dzamkad999-cell/prosypaemsya-media/main/telegram/",
  "note": "Срочный пакет на 30.11 (пакет недели не был прислан вовремя). Видео-посты: send_message, html, превью YouTube, кнопка «Смотреть на YouTube».",
  "posts": [
@@ -13,7 +13,12 @@
    "button_label": "Смотреть на YouTube",
    "button_url": "https://www.youtube.com/watch?v=HsdYbO-yX7E",
    "condition": "Перед публикацией проверить через YouTube API, что ролик public.",
-   "published": null
+   "published": {
+    "message_id": 40,
+    "at": "2026-11-30T13:18:56Z",
+    "note": "выпущен сразу по просьбе Mariia, раньше слота 17:00",
+    "video_check": "HsdYbO-yX7E public"
+   }
   },
   {
    "id": "mon-2030",
