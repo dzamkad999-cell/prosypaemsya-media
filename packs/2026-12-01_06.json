@@ -43,7 +43,10 @@
     "Редко",
     "Никогда"
    ],
-   "published": null
+   "published": {
+    "message_id": 50,
+    "at": "2026-12-01T14:06:08Z"
+   }
   },
   {
    "id": "tue-2030",
