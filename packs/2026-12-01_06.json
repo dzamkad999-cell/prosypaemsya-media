@@ -264,7 +264,10 @@
    "type": "text",
    "video": null,
    "text": "<b>Неделя «Просыпаемся» на YouTube</b>\n\nЕсли что-то пропустил, вот главное за неделю:\n\n• Опыт Аша: как толпа ломает очевидное — https://www.youtube.com/watch?v=HsdYbO-yX7E\n• Опыт Милгрэма: 65% дошли до конца — https://www.youtube.com/watch?v=kuXekaJcMSw\n• Таскиги: 40 лет без лечения — https://www.youtube.com/watch?v=6MQ3aODnXag\n• МК-Ультра: вся история, фильм — https://www.youtube.com/watch?v=LLBrMNX5iww\n• Лаборатория Х — https://www.youtube.com/watch?v=2HaBuikCAWs\n\nКаждый вечер на канале новый ролик. Подпишись, чтобы не пропустить.\n\n#просыпаемся #рассекречено #восприятие",
-   "published": null,
+   "published": {
+    "message_id": 91,
+    "at": "2026-12-05T17:37:31Z"
+   },
    "button_label": "Канал «Просыпаемся» на YouTube",
    "button_url": "https://www.youtube.com/channel/UCAznN5asfwEWDJqjlCDDM_w?sub_confirmation=1"
   },
