@@ -351,7 +351,13 @@
    "id": "sun13-2030",
    "at": "2026-12-13T20:30",
    "type": "fresh_video",
-   "published": null
+   "published": {
+    "message_id": 172,
+    "at": "2026-12-13T17:32:37Z",
+    "video": "DZEWnEuUVsM",
+    "video_check": "DZEWnEuUVsM public",
+    "text": "<b>Две минуты тишины сильнее музыки</b>\n\nКардиолог Лучано Бернарди изучал, как музыка влияет на дыхание, пульс и давление.\n\nДвухминутные паузы тишины между треками расслабляли сильнее любой музыки: дыхание замедлялось, пульс и давление опускались ниже исходных.\n\nТишина — не пустота. Это место, где ты слышишь себя.\n\n🎬 https://www.youtube.com/watch?v=DZEWnEuUVsM\n\nИсточник: Bernardi, Porta & Sleight (2006), Heart; Kirste et al. (2015), Brain Structure and Function.\n\n#тишина #осознанность #пробуждение #просыпаемся"
+   }
   }
  ]
 }
