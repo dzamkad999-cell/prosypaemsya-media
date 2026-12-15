@@ -1,5 +1,5 @@
 {
- "status": "approved",
+ "status": "paused",
  "approved_by": "Mariia, 2026-11-30 16:18 МСК: «Не надо на одобрение. Просто выпускай»",
  "img_base": "https://raw.githubusercontent.com/dzamkad999-cell/prosypaemsya-media/main/telegram/",
  "note": "Неделя 14–20 декабря. video_post — шортсы канала, ещё не попавшие в Telegram; тексты собраны только из фактов и источников в описаниях роликов. fresh_video: в момент публикации взять самый новый публичный ролик канала, которого ещё нет ни в одном пакете, и собрать пост из его названия и описания. Если нового ролика нет — published = \"skipped\".",
@@ -295,5 +295,6 @@
    "type": "fresh_video",
    "published": null
   }
- ]
+ ],
+ "paused_by": "Mariia, 2026-12-15 23:22 МСК: «В Telegram пока ничего не публикуем»"
 }
